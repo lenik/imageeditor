@@ -1,0 +1,44 @@
+# Build artifacts
+/.cache/
+/build/
+builddir/
+*.o
+*.a
+*.so
+*.so.*
+
+# Compiled binaries
+/imageeditor
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*~
+
+# Debian build files
+*.deb
+*.build
+*.changes
+*.dsc
+*.tar.gz
+*.tar.xz
+debian/files
+debian/*-stamp
+debian/*.substvars
+debian/*.debhelper*
+debian/imageeditor/
+
+# Meson files
+meson-private/
+meson-info/
+meson-logs/
